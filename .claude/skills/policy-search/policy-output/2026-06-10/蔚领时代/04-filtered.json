@@ -1,0 +1,14 @@
+{
+  "_step": "Step 4a - 过滤保留: 通过域名白名单验证的搜索结果",
+  "timing": {
+    "started_at": "2026-06-10 19:23:46",
+    "completed_at": "2026-06-10 19:23:47",
+    "duration_seconds": 1.0,
+    "cumulative_seconds": 43.0,
+    "inter_step_delay_seconds": 1.0
+  },
+  "raw_count": 0,
+  "dedup_before_count": 0,
+  "kept_count": 0,
+  "results": []
+}

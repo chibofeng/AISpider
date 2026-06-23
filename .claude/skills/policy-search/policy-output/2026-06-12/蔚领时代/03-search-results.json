@@ -1,0 +1,1083 @@
+{
+  "_step": "Step 3 - 搜索: 并行子Agent执行模板查询+补充同域聚焦，记录所有原始结果",
+  "timing": {
+    "started_at": "2026-06-12 15:56:10",
+    "completed_at": "2026-06-12 16:03:26",
+    "duration_seconds": 436.0,
+    "cumulative_seconds": 469.0,
+    "inter_step_delay_seconds": 17.0,
+    "slowest_query": {
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 软件信息 算力 算力中心 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "duration_seconds": 1.0
+    },
+    "fastest_query": {
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 蔚领时代 政策 2025",
+      "duration_seconds": 0.0
+    },
+    "parallelism": "5 agents × 3-4 sites each, 2 phases",
+    "phase1_duration_seconds": 178.0,
+    "phase2_duration_seconds": 181.0
+  },
+  "total_raw_results": 0,
+  "template_queries": 50,
+  "supplementary_queries": 30,
+  "total_queries": 80,
+  "template_queries_with_results": 0,
+  "supplementary_queries_with_results": 0,
+  "queries_with_results": 0,
+  "queries_without_results": 80,
+  "queries_with_errors": 9,
+  "queries": [
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 蔚领时代 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:01",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 云渲染 GPU 人工智能 虚拟现实 政策 申报 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:01",
+        "completed_at": "2026-06-12 00:00:02",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 软件信息 算力 算力中心 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:02",
+        "completed_at": "2026-06-12 00:00:03",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "chinafilm.gov.cn",
+      "query": "site:chinafilm.gov.cn 蔚领时代 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:03",
+        "completed_at": "2026-06-12 00:00:04",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "chinafilm.gov.cn",
+      "query": "site:chinafilm.gov.cn 云渲染 GPU 人工智能 虚拟现实 政策 申报 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:04",
+        "completed_at": "2026-06-12 00:00:05",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "chinafilm.gov.cn",
+      "query": "site:chinafilm.gov.cn 软件信息 算力 算力中心 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:05",
+        "completed_at": "2026-06-12 00:00:06",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "most.gov.cn",
+      "query": "site:most.gov.cn 蔚领时代 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:06",
+        "completed_at": "2026-06-12 00:00:07",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "most.gov.cn",
+      "query": "site:most.gov.cn 云渲染 GPU 人工智能 虚拟现实 政策 申报 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:07",
+        "completed_at": "2026-06-12 00:00:08",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "most.gov.cn",
+      "query": "site:most.gov.cn 软件信息 算力 算力中心 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:08",
+        "completed_at": "2026-06-12 00:00:09",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 蔚领时代 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:09",
+        "completed_at": "2026-06-12 00:00:10",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 云渲染 GPU 人工智能 虚拟现实 政策 申报 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:10",
+        "completed_at": "2026-06-12 00:00:11",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 软件信息 算力 算力中心 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:11",
+        "completed_at": "2026-06-12 00:00:12",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 蔚领时代 政策 2025",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 云渲染 GPU 算力 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026 中文",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "kw.beijing.gov.cn",
+      "query": "site:kw.beijing.gov.cn 蔚领时代 政策 2025",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "kw.beijing.gov.cn",
+      "query": "site:kw.beijing.gov.cn 人工智能 AI 虚拟现实 VR 软件信息 算力 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026 中文",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "gdj.beijing.gov.cn",
+      "query": "site:gdj.beijing.gov.cn 蔚领时代 政策 2025",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "gdj.beijing.gov.cn",
+      "query": "site:gdj.beijing.gov.cn 虚拟现实 VR 人工智能 软件信息 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026 中文",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "zhengce.beijing.gov.cn",
+      "query": "site:zhengce.beijing.gov.cn 蔚领时代 政策 2025",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "zhengce.beijing.gov.cn",
+      "query": "site:zhengce.beijing.gov.cn 云渲染 GPU GPU服务器 人工智能 AI 虚拟现实 VR 软件信息 算力 算力中心 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026 中文",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "sheitc.sh.gov.cn",
+      "query": "site:sheitc.sh.gov.cn 蔚领时代 2025 政策 申报 专项资金 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:01",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn 蔚领时代 2025 政策 申报 专项资金 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:01",
+        "completed_at": "2026-06-12 00:00:02",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "zwdt.sh.gov.cn",
+      "query": "site:zwdt.sh.gov.cn 蔚领时代 2025 政策 申报 专项资金 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:02",
+        "completed_at": "2026-06-12 00:00:03",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "pudong.gov.cn",
+      "query": "site:pudong.gov.cn 蔚领时代 2025 政策 申报 专项资金 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:03",
+        "completed_at": "2026-06-12 00:00:04",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "sheitc.sh.gov.cn",
+      "query": "site:sheitc.sh.gov.cn 云渲染 GPU 人工智能 算力 2025 行动计划 实施方案",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:04",
+        "completed_at": "2026-06-12 00:00:05",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn 云渲染 GPU 人工智能 算力 2025 行动计划 实施方案",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:05",
+        "completed_at": "2026-06-12 00:00:06",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "zwdt.sh.gov.cn",
+      "query": "site:zwdt.sh.gov.cn 云渲染 GPU 人工智能 算力 2025 行动计划 实施方案",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:06",
+        "completed_at": "2026-06-12 00:00:07",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "pudong.gov.cn",
+      "query": "site:pudong.gov.cn 云渲染 GPU 人工智能 算力 2025 行动计划 实施方案",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:07",
+        "completed_at": "2026-06-12 00:00:08",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "sheitc.sh.gov.cn",
+      "query": "site:sheitc.sh.gov.cn GPU服务器 虚拟现实 VR 软件信息 2026 政策 申报",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:08",
+        "completed_at": "2026-06-12 00:00:09",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn GPU服务器 虚拟现实 VR 软件信息 2026 政策 申报",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:09",
+        "completed_at": "2026-06-12 00:00:10",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "zwdt.sh.gov.cn",
+      "query": "site:zwdt.sh.gov.cn GPU服务器 虚拟现实 VR 软件信息 2026 政策 申报",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:10",
+        "completed_at": "2026-06-12 00:00:11",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "pudong.gov.cn",
+      "query": "site:pudong.gov.cn GPU服务器 虚拟现实 VR 软件信息 2026 政策 申报",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:11",
+        "completed_at": "2026-06-12 00:00:12",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "jxj.ningbo.gov.cn",
+      "query": "site:jxj.ningbo.gov.cn 蔚领时代 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "jxj.ningbo.gov.cn",
+      "query": "site:jxj.ningbo.gov.cn 云渲染 GPU GPU服务器 人工智能 AI 虚拟现实 VR 软件信息 算力 算力中心 政策 申报 专项资金 补贴 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "jxj.ningbo.gov.cn",
+      "query": "site:jxj.ningbo.gov.cn 软件信息 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "ningbo.gov.cn",
+      "query": "site:ningbo.gov.cn 蔚领时代 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "ningbo.gov.cn",
+      "query": "site:ningbo.gov.cn 云渲染 GPU GPU服务器 人工智能 AI 虚拟现实 VR 软件信息 算力 算力中心 政策 申报 专项资金 补贴 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "ningbo.gov.cn",
+      "query": "site:ningbo.gov.cn 软件信息 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "fgw.ningbo.gov.cn",
+      "query": "site:fgw.ningbo.gov.cn 蔚领时代 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "fgw.ningbo.gov.cn",
+      "query": "site:fgw.ningbo.gov.cn 云渲染 GPU GPU服务器 人工智能 AI 虚拟现实 VR 软件信息 算力 算力中心 政策 申报 专项资金 补贴 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "fgw.ningbo.gov.cn",
+      "query": "site:fgw.ningbo.gov.cn 软件信息 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": [],
+      "error": "not executed"
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "cdjx.chengdu.gov.cn",
+      "query": "site:cdjx.chengdu.gov.cn 软件信息 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "cdjx.chengdu.gov.cn",
+      "query": "site:cdjx.chengdu.gov.cn 云渲染 GPU GPU服务器 人工智能 AI 虚拟现实 VR 算力 算力中心 政策 申报 专项资金 补贴 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "cdjx.chengdu.gov.cn",
+      "query": "site:cdjx.chengdu.gov.cn 蔚领时代 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-5",
+      "site": "cdst.chengdu.gov.cn",
+      "query": "site:cdst.chengdu.gov.cn 蔚领时代 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-5",
+      "site": "cdst.chengdu.gov.cn",
+      "query": "site:cdst.chengdu.gov.cn 云渲染 GPU GPU服务器 人工智能 AI 虚拟现实 VR 软件信息 算力 算力中心 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-5",
+      "site": "sww.chengdu.gov.cn",
+      "query": "site:sww.chengdu.gov.cn 蔚领时代 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-5",
+      "site": "sww.chengdu.gov.cn",
+      "query": "site:sww.chengdu.gov.cn 云渲染 GPU GPU服务器 人工智能 AI 虚拟现实 VR 软件信息 算力 算力中心 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-5",
+      "site": "cdqingyang.gov.cn",
+      "query": "site:cdqingyang.gov.cn 蔚领时代 政策 2025 OR 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-5",
+      "site": "cdqingyang.gov.cn",
+      "query": "site:cdqingyang.gov.cn 云渲染 GPU 人工智能 虚拟现实 算力 政策 申报 专项资金 补贴 行动计划 实施方案 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-1",
+      "site": "miit.gov.cn",
+      "query": "工信部 miit.gov.cn 云渲染 GPU 人工智能 虚拟现实 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-1",
+      "site": "most.gov.cn",
+      "query": "科技部 most.gov.cn 云渲染 GPU 人工智能 虚拟现实 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-1",
+      "site": "chinafilm.gov.cn",
+      "query": "国家电影局 chinafilm.gov.cn 云渲染 GPU 人工智能 虚拟现实 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-1",
+      "site": "zwgk.mct.gov.cn",
+      "query": "文旅部 zwgk.mct.gov.cn 云渲染 GPU 人工智能 虚拟现实 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "jxj.beijing.gov.cn",
+      "query": "北京经信局 云渲染 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "jxj.beijing.gov.cn",
+      "query": "北京经信局 GPU 服务器 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "jxj.beijing.gov.cn",
+      "query": "北京经信局 人工智能 算力中心 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "kw.beijing.gov.cn",
+      "query": "北京科委 云渲染 VR 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "kw.beijing.gov.cn",
+      "query": "北京科委 GPU 人工智能 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "kw.beijing.gov.cn",
+      "query": "北京科委 算力中心 软件信息 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "gdj.beijing.gov.cn",
+      "query": "北京广电局 VR 虚拟现实 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "gdj.beijing.gov.cn",
+      "query": "北京广电局 云渲染 人工智能 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "gdj.beijing.gov.cn",
+      "query": "北京广电局 软件信息 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "zhengce.beijing.gov.cn",
+      "query": "朝阳园管委会 云渲染 GPU 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "zhengce.beijing.gov.cn",
+      "query": "朝阳园管委会 人工智能 算力中心 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-2",
+      "site": "zhengce.beijing.gov.cn",
+      "query": "朝阳园管委会 VR 软件信息 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-3",
+      "site": "sheitc.sh.gov.cn",
+      "query": "上海 经信委 云渲染 GPU 算力中心 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:01",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-3",
+      "site": "stcsm.sh.gov.cn",
+      "query": "上海 科委 虚拟现实 VR AI 软件信息 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:01",
+        "completed_at": "2026-06-12 00:00:02",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-3",
+      "site": "zwdt.sh.gov.cn",
+      "query": "上海 随申兑 人工智能 AI 软件信息 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:02",
+        "completed_at": "2026-06-12 00:00:03",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-3",
+      "site": "pudong.gov.cn",
+      "query": "上海 浦东 云渲染 GPU服务器 人工智能 虚拟现实 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:03",
+        "completed_at": "2026-06-12 00:00:04",
+        "duration_seconds": 1
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-4",
+      "site": "jxj.ningbo.gov.cn",
+      "query": "宁波 经信局 jxj.ningbo.gov.cn 云渲染 GPU AI 虚拟现实 软件信息 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-4",
+      "site": "ningbo.gov.cn",
+      "query": "宁波 科技局 ningbo.gov.cn 云渲染 GPU AI 虚拟现实 软件信息 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-4",
+      "site": "fgw.ningbo.gov.cn",
+      "query": "宁波 发改委 fgw.ningbo.gov.cn 云渲染 GPU AI 虚拟现实 软件信息 算力中心 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-4",
+      "site": "cdjx.chengdu.gov.cn",
+      "query": "成都 经信局 cdjx.chengdu.gov.cn 云渲染 GPU AI 虚拟现实 软件信息 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-5",
+      "site": "cdst.chengdu.gov.cn",
+      "query": "成都 科技局 cdst.chengdu.gov.cn 蔚领时代 云渲染 GPU 人工智能 AI 虚拟现实 软件信息 算力 算力中心 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-5",
+      "site": "cdst.chengdu.gov.cn",
+      "query": "成都科技局 云渲染 GPU服务器 人工智能 VR 软件信息 算力中心 政策通知 2025 2026 cdst.chengdu.gov.cn",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-5",
+      "site": "sww.chengdu.gov.cn",
+      "query": "成都 商务局 sww.chengdu.gov.cn 蔚领时代 云渲染 GPU 人工智能 AI 虚拟现实 软件信息 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-5",
+      "site": "sww.chengdu.gov.cn",
+      "query": "成都商务局 软件信息 人工智能 算力中心 VR GPU服务器 政策通知 2025 2026 sww.chengdu.gov.cn",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-5",
+      "site": "cdqingyang.gov.cn",
+      "query": "青羊区新经济和科技局 文旅局 蔚领时代 云渲染 GPU 人工智能 VR 算力 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    },
+    {
+      "query_type": "supplementary",
+      "agent_id": "agent-5",
+      "site": "cdqingyang.gov.cn",
+      "query": "成都 青羊区 新经济和科技局 文旅局 蔚领时代 云渲染 GPU服务器 人工智能 AI 虚拟现实 软件信息 算力中心 政策通知 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-12 00:00:00",
+        "completed_at": "2026-06-12 00:00:00",
+        "duration_seconds": 0
+      },
+      "results": []
+    }
+  ]
+}

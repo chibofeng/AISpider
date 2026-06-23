@@ -1,0 +1,745 @@
+{
+  "_step": "Step 3 - 搜索: 对每个目标网站执行搜索查询，记录所有原始结果和错误",
+  "timing": {
+    "started_at": "2026-06-06T15:58:34.941588",
+    "completed_at": "2026-06-06T16:03:46.283570",
+    "duration_seconds": 311.342,
+    "slowest_query": {
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 蔚领时代 政策",
+      "duration_seconds": 10.803
+    },
+    "fastest_query": {
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 蔚领时代",
+      "duration_seconds": 3.084
+    }
+  },
+  "total_raw_results": 0,
+  "total_queries": 60,
+  "queries_with_results": 0,
+  "queries_without_results": 60,
+  "queries_with_errors": 0,
+  "queries": [
+    {
+      "site": "chinafilm.gov.cn",
+      "query": "site:chinafilm.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:58:34.946307",
+        "completed_at": "2026-06-06T15:58:40.269060",
+        "duration_seconds": 5.323
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "chinafilm.gov.cn",
+      "query": "site:chinafilm.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:58:40.269134",
+        "completed_at": "2026-06-06T15:58:45.544421",
+        "duration_seconds": 5.275
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "chinafilm.gov.cn",
+      "query": "site:chinafilm.gov.cn 影视 数字制作 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:58:45.544450",
+        "completed_at": "2026-06-06T15:58:52.381242",
+        "duration_seconds": 6.837
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "chinafilm.gov.cn",
+      "query": "site:chinafilm.gov.cn 影视 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:58:52.381299",
+        "completed_at": "2026-06-06T15:58:56.500548",
+        "duration_seconds": 4.119
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "chinafilm.gov.cn",
+      "query": "site:chinafilm.gov.cn 影视 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:58:56.500585",
+        "completed_at": "2026-06-06T15:59:02.088790",
+        "duration_seconds": 5.588
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:02.088847",
+        "completed_at": "2026-06-06T15:59:05.934256",
+        "duration_seconds": 3.845
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:05.934318",
+        "completed_at": "2026-06-06T15:59:09.609371",
+        "duration_seconds": 3.675
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:09.609428",
+        "completed_at": "2026-06-06T15:59:14.098396",
+        "duration_seconds": 4.489
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 人工智能 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:14.098422",
+        "completed_at": "2026-06-06T15:59:18.826454",
+        "duration_seconds": 4.728
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 人工智能 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:18.826500",
+        "completed_at": "2026-06-06T15:59:24.890534",
+        "duration_seconds": 6.064
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "most.gov.cn",
+      "query": "site:most.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:24.890592",
+        "completed_at": "2026-06-06T15:59:32.150078",
+        "duration_seconds": 7.259
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "most.gov.cn",
+      "query": "site:most.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:32.150114",
+        "completed_at": "2026-06-06T15:59:37.788490",
+        "duration_seconds": 5.638
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "most.gov.cn",
+      "query": "site:most.gov.cn 人工智能 数字内容 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:37.788525",
+        "completed_at": "2026-06-06T15:59:42.932972",
+        "duration_seconds": 5.144
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "most.gov.cn",
+      "query": "site:most.gov.cn 人工智能 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:42.933030",
+        "completed_at": "2026-06-06T15:59:53.650050",
+        "duration_seconds": 10.717
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "most.gov.cn",
+      "query": "site:most.gov.cn 人工智能 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:53.650102",
+        "completed_at": "2026-06-06T15:59:57.473625",
+        "duration_seconds": 3.824
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T15:59:57.473681",
+        "completed_at": "2026-06-06T16:00:00.557634",
+        "duration_seconds": 3.084
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:00.557669",
+        "completed_at": "2026-06-06T16:00:07.316447",
+        "duration_seconds": 6.759
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 数字文化 文化科技 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:07.316483",
+        "completed_at": "2026-06-06T16:00:15.847631",
+        "duration_seconds": 8.531
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 数字文化 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:15.847676",
+        "completed_at": "2026-06-06T16:00:19.640992",
+        "duration_seconds": 3.793
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwgk.mct.gov.cn",
+      "query": "site:zwgk.mct.gov.cn 数字文化 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:19.641031",
+        "completed_at": "2026-06-06T16:00:27.279672",
+        "duration_seconds": 7.639
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:27.279717",
+        "completed_at": "2026-06-06T16:00:31.924612",
+        "duration_seconds": 4.645
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:31.924657",
+        "completed_at": "2026-06-06T16:00:42.727284",
+        "duration_seconds": 10.803
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:42.727313",
+        "completed_at": "2026-06-06T16:00:46.694404",
+        "duration_seconds": 3.967
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 人工智能 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:46.694453",
+        "completed_at": "2026-06-06T16:00:52.109188",
+        "duration_seconds": 5.415
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "jxj.beijing.gov.cn",
+      "query": "site:jxj.beijing.gov.cn 人工智能 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:52.109246",
+        "completed_at": "2026-06-06T16:00:58.273560",
+        "duration_seconds": 6.164
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "kw.beijing.gov.cn",
+      "query": "site:kw.beijing.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:00:58.273605",
+        "completed_at": "2026-06-06T16:01:01.418951",
+        "duration_seconds": 3.145
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "kw.beijing.gov.cn",
+      "query": "site:kw.beijing.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:01.418995",
+        "completed_at": "2026-06-06T16:01:05.241913",
+        "duration_seconds": 3.823
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "kw.beijing.gov.cn",
+      "query": "site:kw.beijing.gov.cn 人工智能 数字内容 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:05.241971",
+        "completed_at": "2026-06-06T16:01:08.855551",
+        "duration_seconds": 3.614
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "kw.beijing.gov.cn",
+      "query": "site:kw.beijing.gov.cn 人工智能 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:08.855585",
+        "completed_at": "2026-06-06T16:01:12.815574",
+        "duration_seconds": 3.96
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "kw.beijing.gov.cn",
+      "query": "site:kw.beijing.gov.cn 人工智能 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:12.815594",
+        "completed_at": "2026-06-06T16:01:16.023434",
+        "duration_seconds": 3.208
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "gdj.beijing.gov.cn",
+      "query": "site:gdj.beijing.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:16.023494",
+        "completed_at": "2026-06-06T16:01:20.782667",
+        "duration_seconds": 4.759
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "gdj.beijing.gov.cn",
+      "query": "site:gdj.beijing.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:20.782697",
+        "completed_at": "2026-06-06T16:01:24.650465",
+        "duration_seconds": 3.868
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "gdj.beijing.gov.cn",
+      "query": "site:gdj.beijing.gov.cn 影视科技 超高清 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:24.650512",
+        "completed_at": "2026-06-06T16:01:31.170143",
+        "duration_seconds": 6.52
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "gdj.beijing.gov.cn",
+      "query": "site:gdj.beijing.gov.cn 影视科技 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:31.170195",
+        "completed_at": "2026-06-06T16:01:36.489479",
+        "duration_seconds": 5.319
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "gdj.beijing.gov.cn",
+      "query": "site:gdj.beijing.gov.cn 影视科技 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:36.489536",
+        "completed_at": "2026-06-06T16:01:40.714938",
+        "duration_seconds": 4.225
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zhengce.beijing.gov.cn",
+      "query": "site:zhengce.beijing.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:40.714968",
+        "completed_at": "2026-06-06T16:01:45.850414",
+        "duration_seconds": 5.135
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zhengce.beijing.gov.cn",
+      "query": "site:zhengce.beijing.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:45.850482",
+        "completed_at": "2026-06-06T16:01:51.357299",
+        "duration_seconds": 5.507
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zhengce.beijing.gov.cn",
+      "query": "site:zhengce.beijing.gov.cn 人工智能 数字经济 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:51.357341",
+        "completed_at": "2026-06-06T16:01:56.580487",
+        "duration_seconds": 5.223
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zhengce.beijing.gov.cn",
+      "query": "site:zhengce.beijing.gov.cn 人工智能 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:56.580532",
+        "completed_at": "2026-06-06T16:01:59.862601",
+        "duration_seconds": 3.282
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zhengce.beijing.gov.cn",
+      "query": "site:zhengce.beijing.gov.cn 人工智能 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:01:59.862633",
+        "completed_at": "2026-06-06T16:02:05.084209",
+        "duration_seconds": 5.222
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "sheitc.sh.gov.cn",
+      "query": "site:sheitc.sh.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:05.084259",
+        "completed_at": "2026-06-06T16:02:10.262445",
+        "duration_seconds": 5.178
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "sheitc.sh.gov.cn",
+      "query": "site:sheitc.sh.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:10.262498",
+        "completed_at": "2026-06-06T16:02:15.731461",
+        "duration_seconds": 5.469
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "sheitc.sh.gov.cn",
+      "query": "site:sheitc.sh.gov.cn 算力 云渲染 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:15.731502",
+        "completed_at": "2026-06-06T16:02:20.713851",
+        "duration_seconds": 4.982
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "sheitc.sh.gov.cn",
+      "query": "site:sheitc.sh.gov.cn 算力 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:20.713893",
+        "completed_at": "2026-06-06T16:02:26.377724",
+        "duration_seconds": 5.664
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "sheitc.sh.gov.cn",
+      "query": "site:sheitc.sh.gov.cn 算力 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:26.377773",
+        "completed_at": "2026-06-06T16:02:31.987152",
+        "duration_seconds": 5.609
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:31.987184",
+        "completed_at": "2026-06-06T16:02:37.552747",
+        "duration_seconds": 5.566
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:37.552790",
+        "completed_at": "2026-06-06T16:02:44.641278",
+        "duration_seconds": 7.088
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn 人工智能 算力 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:44.641325",
+        "completed_at": "2026-06-06T16:02:48.356688",
+        "duration_seconds": 3.715
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn 人工智能 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:48.356735",
+        "completed_at": "2026-06-06T16:02:53.098455",
+        "duration_seconds": 4.742
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn 人工智能 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:02:53.098511",
+        "completed_at": "2026-06-06T16:03:00.068727",
+        "duration_seconds": 6.97
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwdt.sh.gov.cn",
+      "query": "site:zwdt.sh.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:00.068771",
+        "completed_at": "2026-06-06T16:03:04.494638",
+        "duration_seconds": 4.426
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwdt.sh.gov.cn",
+      "query": "site:zwdt.sh.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:04.494670",
+        "completed_at": "2026-06-06T16:03:07.749915",
+        "duration_seconds": 3.255
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwdt.sh.gov.cn",
+      "query": "site:zwdt.sh.gov.cn 算力 数字经济 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:07.749962",
+        "completed_at": "2026-06-06T16:03:11.602306",
+        "duration_seconds": 3.852
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwdt.sh.gov.cn",
+      "query": "site:zwdt.sh.gov.cn 算力 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:11.602342",
+        "completed_at": "2026-06-06T16:03:15.646204",
+        "duration_seconds": 4.044
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "zwdt.sh.gov.cn",
+      "query": "site:zwdt.sh.gov.cn 算力 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:15.646223",
+        "completed_at": "2026-06-06T16:03:19.271202",
+        "duration_seconds": 3.625
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "pudong.gov.cn",
+      "query": "site:pudong.gov.cn 蔚领时代",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:19.271241",
+        "completed_at": "2026-06-06T16:03:27.562707",
+        "duration_seconds": 8.291
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "pudong.gov.cn",
+      "query": "site:pudong.gov.cn 蔚领时代 政策",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:27.562759",
+        "completed_at": "2026-06-06T16:03:33.115584",
+        "duration_seconds": 5.553
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "pudong.gov.cn",
+      "query": "site:pudong.gov.cn 数字经济 算力 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:33.115679",
+        "completed_at": "2026-06-06T16:03:38.571862",
+        "duration_seconds": 5.456
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "pudong.gov.cn",
+      "query": "site:pudong.gov.cn 数字经济 申报通知 专项资金 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:38.571918",
+        "completed_at": "2026-06-06T16:03:42.363088",
+        "duration_seconds": 3.791
+      },
+      "results": [],
+      "error": null
+    },
+    {
+      "site": "pudong.gov.cn",
+      "query": "site:pudong.gov.cn 数字经济 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-06T16:03:42.363140",
+        "completed_at": "2026-06-06T16:03:46.283265",
+        "duration_seconds": 3.92
+      },
+      "results": [],
+      "error": null
+    }
+  ]
+}

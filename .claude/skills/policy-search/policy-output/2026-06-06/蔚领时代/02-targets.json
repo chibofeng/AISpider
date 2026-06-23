@@ -1,0 +1,108 @@
+{
+  "_step": "Step 2 - 目标网站选择: 根据行业映射规则筛选政府网站，说明每个网站的相关性",
+  "timing": {
+    "started_at": "2026-06-06T15:52:37.812496",
+    "completed_at": "2026-06-06 17:38:32",
+    "duration_seconds": 0.0
+  },
+  "selected_count": 12,
+  "total_planned_queries": 60,
+  "sites": [
+    {
+      "region": "国家级",
+      "agency": "国家电影局",
+      "domain": "chinafilm.gov.cn",
+      "policy_url": "https://www.chinafilm.gov.cn/xxgk/gztz/",
+      "relevance": "影视数字内容与数字制作相关政策，适合查找影视科技、数字内容制作支持政策。",
+      "planned_queries": 5
+    },
+    {
+      "region": "国家级",
+      "agency": "工信部",
+      "domain": "miit.gov.cn",
+      "policy_url": "https://www.miit.gov.cn/zwgk/index.html",
+      "relevance": "人工智能、软件、云计算、算力基础设施等国家级产业政策核心来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "国家级",
+      "agency": "科技部",
+      "domain": "most.gov.cn",
+      "policy_url": "https://www.most.gov.cn/satp/",
+      "relevance": "科技创新、人工智能、算力和科技项目申报通知的重要来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "国家级",
+      "agency": "文旅部",
+      "domain": "zwgk.mct.gov.cn",
+      "policy_url": "https://zwgk.mct.gov.cn/zfxxgkml/",
+      "relevance": "数字文化、文化科技融合、文旅数字化政策来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "北京",
+      "agency": "北京市经信局",
+      "domain": "jxj.beijing.gov.cn",
+      "policy_url": "https://jxj.beijing.gov.cn/zwgk/",
+      "relevance": "北京人工智能、软件、云计算与数字经济专项政策核心来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "北京",
+      "agency": "北京市科委",
+      "domain": "kw.beijing.gov.cn",
+      "policy_url": "https://kw.beijing.gov.cn/zwgk/",
+      "relevance": "北京科技计划、AI与前沿技术项目支持政策来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "北京",
+      "agency": "北京市广电局",
+      "domain": "gdj.beijing.gov.cn",
+      "policy_url": "https://gdj.beijing.gov.cn/zwxx/tzgg2/",
+      "relevance": "影视科技、超高清、数字视听等方向通知与扶持政策来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "北京",
+      "agency": "朝阳园管委会",
+      "domain": "zhengce.beijing.gov.cn",
+      "policy_url": "https://zhengce.beijing.gov.cn/#/announcement/notice?region=110105",
+      "relevance": "北京区级企业扶持、创新券、专项资金和申报通知补充来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "上海",
+      "agency": "上海市经信委",
+      "domain": "sheitc.sh.gov.cn",
+      "policy_url": "https://www.sheitc.sh.gov.cn",
+      "relevance": "上海算力、软件和云服务支持政策来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "上海",
+      "agency": "上海市科学技术委员会",
+      "domain": "stcsm.sh.gov.cn",
+      "policy_url": "https://stcsm.sh.gov.cn/zwgk/",
+      "relevance": "科技创新与AI项目政策来源。",
+      "planned_queries": 5
+    },
+    {
+      "region": "上海",
+      "agency": "随申兑惠企政策精准服务",
+      "domain": "zwdt.sh.gov.cn",
+      "policy_url": "https://zwdt.sh.gov.cn/qykj/shell_oc_policy_zq/policy/index?from=zwfw",
+      "relevance": "上海面向企业的扶持政策聚合服务，但仍在白名单域名内。",
+      "planned_queries": 5
+    },
+    {
+      "region": "上海",
+      "agency": "上海浦东",
+      "domain": "pudong.gov.cn",
+      "policy_url": "https://www.pudong.gov.cn/zwgk/",
+      "relevance": "浦东新区算力、数字经济和产业扶持政策来源。",
+      "planned_queries": 5
+    }
+  ]
+}

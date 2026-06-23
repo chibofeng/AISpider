@@ -1,0 +1,16 @@
+{
+  "_step": "Step 5.5 - 相关性评分: 对每条政策按1-5分打分，决定归类为高度相关/可能相关/丢弃",
+  "timing": {
+    "started_at": "2026-06-10 19:23:48",
+    "completed_at": "2026-06-10 19:23:50",
+    "duration_seconds": 2.0,
+    "cumulative_seconds": 46.0,
+    "inter_step_delay_seconds": 1.0
+  },
+  "total_fetched": 0,
+  "total_scored": 0,
+  "highly_relevant_count": 0,
+  "possibly_relevant_count": 0,
+  "discarded_low_score_count": 0,
+  "policies": []
+}

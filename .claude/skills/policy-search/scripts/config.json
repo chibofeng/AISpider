@@ -1,0 +1,149 @@
+{
+  "allowed_domains": [
+    "chinafilm.gov.cn",
+    "miit.gov.cn",
+    "wap.miit.gov.cn",
+    "most.gov.cn",
+    "service.most.gov.cn",
+    "zwgk.mct.gov.cn",
+    "jxj.beijing.gov.cn",
+    "kw.beijing.gov.cn",
+    "gdj.beijing.gov.cn",
+    "zhengce.beijing.gov.cn",
+    "sheitc.sh.gov.cn",
+    "app.sheitc.sh.gov.cn",
+    "stcsm.sh.gov.cn",
+    "kjgl.stcsm.sh.gov.cn",
+    "zwdt.sh.gov.cn",
+    "pudong.gov.cn",
+    "jxj.ningbo.gov.cn",
+    "ningbo.gov.cn",
+    "fgw.ningbo.gov.cn",
+    "cdjx.chengdu.gov.cn",
+    "cdst.chengdu.gov.cn",
+    "sww.chengdu.gov.cn",
+    "cdqingyang.gov.cn"
+  ],
+  "sites": [
+    {
+      "region": "国家级",
+      "agency": "工信部",
+      "url": "https://www.miit.gov.cn/zwgk/index.html",
+      "article_pattern": "/jgsj/|/zwgk/zcwj/|/zwgk/wjfb/"
+    },
+    {
+      "region": "国家级",
+      "agency": "科技部",
+      "url": "https://www.most.gov.cn/satp/",
+      "article_pattern": "/tztg/|/gzdt/"
+    },
+    {
+      "region": "国家级",
+      "agency": "国家电影局",
+      "url": "https://www.chinafilm.gov.cn/xxgk/gztz/",
+      "article_pattern": "/xxgk/gztz/"
+    },
+    {
+      "region": "国家级",
+      "agency": "文旅部",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/",
+      "article_pattern": "/zfxxgkml/"
+    },
+    {
+      "region": "北京",
+      "agency": "经信局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/",
+      "article_pattern": "/zwgk/|/jxdt/"
+    },
+    {
+      "region": "北京",
+      "agency": "科委",
+      "url": "https://kw.beijing.gov.cn/zwgk/",
+      "article_pattern": "/zwgk/|/art/"
+    },
+    {
+      "region": "北京",
+      "agency": "广电局",
+      "url": "https://gdj.beijing.gov.cn/zwxx/tzgg2/",
+      "article_pattern": "/zwxx/|/art/"
+    },
+    {
+      "region": "北京",
+      "agency": "朝阳园管委会",
+      "url": "https://zhengce.beijing.gov.cn/#/announcement/notice?region=110105",
+      "article_pattern": "/announcement/"
+    },
+    {
+      "region": "上海",
+      "agency": "经信委",
+      "url": "https://www.sheitc.sh.gov.cn",
+      "article_pattern": "/cyfz/|/zwgk/|/gg/"
+    },
+    {
+      "region": "上海",
+      "agency": "科委",
+      "url": "https://stcsm.sh.gov.cn/zwgk/",
+      "article_pattern": "/zwgk/|/art/"
+    },
+    {
+      "region": "上海",
+      "agency": "随申兑",
+      "url": "https://zwdt.sh.gov.cn/qykj/shell_oc_policy_zq/policy/index?from=zwfw",
+      "article_pattern": "/policy/"
+    },
+    {
+      "region": "上海",
+      "agency": "浦东",
+      "url": "https://www.pudong.gov.cn/zwgk/",
+      "article_pattern": "/zwgk/|/art/"
+    },
+    {
+      "region": "宁波",
+      "agency": "经信局",
+      "url": "https://jxj.ningbo.gov.cn/col/col1229561613/index.html",
+      "article_pattern": "/art/"
+    },
+    {
+      "region": "宁波",
+      "agency": "科技局",
+      "url": "https://www.ningbo.gov.cn/col/col1229883680/index.html",
+      "article_pattern": "/art/"
+    },
+    {
+      "region": "宁波",
+      "agency": "发改委",
+      "url": "https://fgw.ningbo.gov.cn/col/col1229020363/index.html",
+      "article_pattern": "/art/"
+    },
+    {
+      "region": "成都",
+      "agency": "经信局",
+      "url": "https://cdjx.chengdu.gov.cn/cdsjxw/c132785/zwgk.shtml",
+      "article_pattern": "/cdsjxw/"
+    },
+    {
+      "region": "成都",
+      "agency": "科技局",
+      "url": "https://cdst.chengdu.gov.cn/cdskxjsj/c179951/list_zwgk.shtml",
+      "article_pattern": "/cdskxjsj/"
+    },
+    {
+      "region": "成都",
+      "agency": "商务局",
+      "url": "https://sww.chengdu.gov.cn/cdswj/zwgk/zwgk.shtml",
+      "article_pattern": "/cdswj/"
+    },
+    {
+      "region": "成都",
+      "agency": "青羊区新经济和科技局",
+      "url": "https://www.cdqingyang.gov.cn/kjxj/tzgg/bm_list.shtml",
+      "article_pattern": "/kjxj/"
+    },
+    {
+      "region": "成都",
+      "agency": "青羊区文旅局",
+      "url": "https://www.cdqingyang.gov.cn/wgl/tzgg/bm_list.shtml",
+      "article_pattern": "/wgl/"
+    }
+  ]
+}

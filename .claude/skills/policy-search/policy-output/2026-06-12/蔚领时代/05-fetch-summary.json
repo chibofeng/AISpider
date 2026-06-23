@@ -1,0 +1,30 @@
+{
+  "_step": "Step 5 - 批量并行抓取",
+  "timing": {
+    "started_at": "2026-06-12 16:03:43",
+    "completed_at": "2026-06-12 16:03:44",
+    "duration_seconds": 1.0,
+    "cumulative_seconds": 487.0,
+    "inter_step_delay_seconds": 8.0,
+    "parallelism": "10 workers",
+    "slowest_fetch_seconds": 0.0,
+    "fastest_fetch_seconds": 0.0,
+    "avg_fetch_seconds": 0.0
+  },
+  "total_urls": 0,
+  "succeeded": 0,
+  "failed": 0,
+  "errors": {
+    "network_timeout": 0,
+    "http_403_anti_crawl": 0,
+    "http_404_not_found": 0,
+    "http_5xx_server_error": 0,
+    "connection_error": 0,
+    "content_too_short": 0,
+    "redirect_loop": 0,
+    "parse_error": 0,
+    "other": 0
+  },
+  "total_content_chars": 0,
+  "results": []
+}

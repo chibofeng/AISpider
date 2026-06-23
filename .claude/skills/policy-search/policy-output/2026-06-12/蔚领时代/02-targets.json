@@ -1,0 +1,166 @@
+{
+  "_step": "Step 2 - 目标网站选择: 根据行业映射规则筛选政府网站，说明每个网站的相关性",
+  "timing": {
+    "started_at": "2026-06-12 15:55:52",
+    "completed_at": "2026-06-12 15:55:53",
+    "duration_seconds": 1.0,
+    "cumulative_seconds": 33.0,
+    "inter_step_delay_seconds": 13.0
+  },
+  "selected_count": 19,
+  "total_planned_queries": 76,
+  "sites": [
+    {
+      "region": "国家级",
+      "agency": "工信部",
+      "domain": "miit.gov.cn",
+      "policy_url": "https://www.miit.gov.cn/zwgk/index.html",
+      "relevance": "覆盖软件信息、算力、人工智能、工业与信息化专项政策，是云渲染/GPU/AI企业的核心国家级来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "国家级",
+      "agency": "科技部",
+      "domain": "most.gov.cn",
+      "policy_url": "https://www.most.gov.cn/satp/",
+      "relevance": "覆盖科技创新、人工智能、算力、科技项目申报与专项通知。",
+      "planned_queries": 4
+    },
+    {
+      "region": "国家级",
+      "agency": "国家电影局",
+      "domain": "chinafilm.gov.cn",
+      "policy_url": "https://www.chinafilm.gov.cn/xxgk/gztz/",
+      "relevance": "云渲染与数字内容制作、影视科技应用场景相关。",
+      "planned_queries": 4
+    },
+    {
+      "region": "国家级",
+      "agency": "文旅部",
+      "domain": "zwgk.mct.gov.cn",
+      "policy_url": "https://zwgk.mct.gov.cn/zfxxgkml/",
+      "relevance": "虚拟现实、数字文旅、文化科技融合相关政策来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "北京",
+      "agency": "经信局",
+      "domain": "jxj.beijing.gov.cn",
+      "policy_url": "https://jxj.beijing.gov.cn/zwgk/",
+      "relevance": "北京软件信息、人工智能、算力与数字经济政策的重要来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "北京",
+      "agency": "科委",
+      "domain": "kw.beijing.gov.cn",
+      "policy_url": "https://kw.beijing.gov.cn/zwgk/",
+      "relevance": "北京科技创新、AI、算力、创新券及项目申报政策来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "北京",
+      "agency": "广电局",
+      "domain": "gdj.beijing.gov.cn",
+      "policy_url": "https://gdj.beijing.gov.cn/zwxx/tzgg2/",
+      "relevance": "VR、数字内容、影视科技与超高清等场景政策相关。",
+      "planned_queries": 4
+    },
+    {
+      "region": "北京",
+      "agency": "朝阳园管委会",
+      "domain": "zhengce.beijing.gov.cn",
+      "policy_url": "https://zhengce.beijing.gov.cn/#/announcement/notice?region=110105",
+      "relevance": "园区和区级惠企政策，可能涉及软件、AI、数字内容企业扶持。",
+      "planned_queries": 4
+    },
+    {
+      "region": "上海",
+      "agency": "经信委",
+      "domain": "sheitc.sh.gov.cn",
+      "policy_url": "https://www.sheitc.sh.gov.cn",
+      "relevance": "上海算力、软件、人工智能、元宇宙与工业互联网政策核心来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "上海",
+      "agency": "科委",
+      "domain": "stcsm.sh.gov.cn",
+      "policy_url": "https://stcsm.sh.gov.cn/zwgk/",
+      "relevance": "上海科技专项、AI与创新平台相关政策来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "上海",
+      "agency": "随申兑",
+      "domain": "zwdt.sh.gov.cn",
+      "policy_url": "https://zwdt.sh.gov.cn/qykj/shell_oc_policy_zq/policy/index?from=zwfw",
+      "relevance": "上海企业申报、兑付、资金扶持与政策申报入口。",
+      "planned_queries": 4
+    },
+    {
+      "region": "上海",
+      "agency": "浦东",
+      "domain": "pudong.gov.cn",
+      "policy_url": "https://www.pudong.gov.cn/zwgk/",
+      "relevance": "浦东新区算力、软件、数字经济与科创政策相关。",
+      "planned_queries": 4
+    },
+    {
+      "region": "宁波",
+      "agency": "经信局",
+      "domain": "jxj.ningbo.gov.cn",
+      "policy_url": "https://jxj.ningbo.gov.cn/col/col1229561613/index.html",
+      "relevance": "GPU服务器、智能制造、工业软件与算力应用相关政策来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "宁波",
+      "agency": "科技局",
+      "domain": "ningbo.gov.cn",
+      "policy_url": "https://www.ningbo.gov.cn/col/col1229883680/index.html",
+      "relevance": "科技创新、算力、数字产业相关市级政策来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "宁波",
+      "agency": "发改委",
+      "domain": "fgw.ningbo.gov.cn",
+      "policy_url": "https://fgw.ningbo.gov.cn/col/col1229020363/index.html",
+      "relevance": "算力基础设施、重大项目、产业布局和能耗配套政策来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "成都",
+      "agency": "经信局",
+      "domain": "cdjx.chengdu.gov.cn",
+      "policy_url": "https://cdjx.chengdu.gov.cn/cdsjxw/c132785/zwgk.shtml",
+      "relevance": "VR、软件、数字经济与工业信息化政策来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "成都",
+      "agency": "科技局",
+      "domain": "cdst.chengdu.gov.cn",
+      "policy_url": "https://cdst.chengdu.gov.cn/cdskxjsj/c179951/list_zwgk.shtml",
+      "relevance": "成都科技创新、人工智能、平台与专项扶持政策来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "成都",
+      "agency": "商务局",
+      "domain": "sww.chengdu.gov.cn",
+      "policy_url": "https://sww.chengdu.gov.cn/cdswj/zwgk/zwgk.shtml",
+      "relevance": "数字消费、会展、服务贸易与产业融合场景政策补充来源。",
+      "planned_queries": 4
+    },
+    {
+      "region": "成都",
+      "agency": "青羊区新经济和科技局/文旅局",
+      "domain": "cdqingyang.gov.cn",
+      "policy_url": "https://www.cdqingyang.gov.cn/kjxj/tzgg/bm_list.shtml",
+      "relevance": "区级新经济、科技、文旅场景扶持，适合VR/数字内容方向补充搜索。",
+      "planned_queries": 4
+    }
+  ]
+}

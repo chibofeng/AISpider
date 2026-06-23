@@ -1,0 +1,99 @@
+{
+  "_step": "Step 4a - 过滤保留: 通过域名白名单验证的搜索结果",
+  "timing": {
+    "started_at": "2026-06-10 19:48:40",
+    "completed_at": "2026-06-10 19:48:42",
+    "duration_seconds": 2.0,
+    "cumulative_seconds": 172.0,
+    "inter_step_delay_seconds": 32.0
+  },
+  "raw_count": 12,
+  "dedup_before_count": 12,
+  "kept_count": 12,
+  "results": [
+    {
+      "title": "北京市经济和信息化局关于组织开展2026年度北京市先进级智能工厂（第二批）申报工作的通知",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202606/t20260603_4684187.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 软件 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市人工智能赋能工业互联网高质量发展实施方案（2026—2028年）解读",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcjd/202605/t20260512_4648111.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "北京市经信局 人工智能 算力 行动计划 实施方案",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "关于公示2026年科技服务业专项扩大科技服务业固定资产投资项目拟支持单位的通知",
+      "url": "https://kw.beijing.gov.cn/zwgk/tzgg/202606/t20260605_4687095.html",
+      "source_domain": "kw.beijing.gov.cn",
+      "from_query": "site:kw.beijing.gov.cn 人工智能 申报通知 专项资金 扶持",
+      "from_site": "kw.beijing.gov.cn"
+    },
+    {
+      "title": "关于公示2026年科技服务业专项企业效能提升项目（第一批）拟支持单位的通知",
+      "url": "https://kw.beijing.gov.cn/zwgk/tzgg/202606/t20260605_4687064.html",
+      "source_domain": "kw.beijing.gov.cn",
+      "from_query": "site:kw.beijing.gov.cn 人工智能 申报通知 专项资金 扶持",
+      "from_site": "kw.beijing.gov.cn"
+    },
+    {
+      "title": "2026年北京市促进“人工智能+视听”产业高质量发展重点项目线上申报正式开启",
+      "url": "https://gdj.beijing.gov.cn/zwxx/tzgg2/202606/t20260603_4683517.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 虚拟拍摄 XR 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "“新时代 新北京”创作攀峰计划（广播电视网络视听作品）年度项目申报指南",
+      "url": "https://gdj.beijing.gov.cn/zwxx/tzgg2/202606/t20260603_4684758.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 虚拟拍摄 XR 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "上海市人民政府办公厅关于印发促进绿色低碳产业发展、培育“元宇宙”新赛道、促进智能终端产业高质量发展等行动方案的通知",
+      "url": "https://www.sheitc.sh.gov.cn/bmgzjxgwj/20221020/962e041bf25b4400a01475895caa7ae7.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 云渲染 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市人民政府关于印发《上海打造未来产业创新高地发展壮大未来产业集群行动方案》的通知",
+      "url": "https://www.sheitc.sh.gov.cn/bmgzjxgwj/20221108/0048949b9bf543c0a095504bb9641525.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 云渲染 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济和信息化委员会 上海市财政局 关于印发《上海市促进产业高质量发展专项资金管理办法（暂行）》的通知",
+      "url": "https://www.sheitc.sh.gov.cn/sjxwxgwj/20250427/02b74cbc2b1a4e8e9dccf6d895b774a5.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 云渲染 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济和信息化委员会 上海市财政局关于印发《上海市中小企业发展专项资金管理办法（暂行）》的通知",
+      "url": "https://www.sheitc.sh.gov.cn/sjxwxgwj/20250909/88322a15f76f424989f23a49915e14dd.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 云渲染 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "关于开展科技贷款保费补贴工作的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/zhtz/20260528/f4790a84d55f43f38696b98b6e5970f1.html",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 算力 人工智能 政策 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "关于印发《宁波市科技创新保险补贴实施细则（试行）》的通知",
+      "url": "https://www.ningbo.gov.cn/art/2025/9/25/art_1229883680_1816115.html",
+      "source_domain": "ningbo.gov.cn",
+      "from_query": "site:ningbo.gov.cn 蔚领时代 政策",
+      "from_site": "ningbo.gov.cn"
+    }
+  ]
+}

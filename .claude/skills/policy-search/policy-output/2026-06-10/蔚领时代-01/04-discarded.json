@@ -1,0 +1,12 @@
+{
+  "_step": "Step 4b - 过滤丢弃: 未通过域名白名单的搜索结果及丢弃原因",
+  "timing": {
+    "started_at": "2026-06-10 19:48:42",
+    "completed_at": "2026-06-10 19:48:43",
+    "duration_seconds": 1.0,
+    "cumulative_seconds": 173.0,
+    "inter_step_delay_seconds": 0.0
+  },
+  "discarded_count": 0,
+  "results": []
+}

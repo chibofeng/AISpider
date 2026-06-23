@@ -1,0 +1,112 @@
+{
+  "_step": "Step 3 - 搜索: 并行子Agent执行模板查询+补充同域聚焦，记录所有原始结果",
+  "timing": {
+    "started_at": "2026-06-10 19:23:20",
+    "completed_at": "2026-06-10 19:23:45",
+    "duration_seconds": 25.0,
+    "cumulative_seconds": 41.0,
+    "inter_step_delay_seconds": 7.0,
+    "slowest_query": {
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 人工智能 软件 行动计划 实施方案 补贴",
+      "duration_seconds": 4.0
+    },
+    "fastest_query": {
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 人工智能 软件 行动计划 实施方案 补贴",
+      "duration_seconds": 4.0
+    },
+    "parallelism": "6 direct search batches executed in this run",
+    "phase1_duration_seconds": 25.0,
+    "phase2_duration_seconds": 0.0
+  },
+  "total_raw_results": 0,
+  "template_queries": 6,
+  "supplementary_queries": 0,
+  "total_queries": 6,
+  "template_queries_with_results": 0,
+  "supplementary_queries_with_results": 0,
+  "queries_with_results": 0,
+  "queries_without_results": 6,
+  "queries_with_errors": 0,
+  "queries": [
+    {
+      "query_type": "template",
+      "agent_id": "agent-1",
+      "site": "miit.gov.cn",
+      "query": "site:miit.gov.cn 人工智能 软件 行动计划 实施方案 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-10 19:23:20",
+        "completed_at": "2026-06-10 19:23:24",
+        "duration_seconds": 4.0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-2",
+      "site": "stcsm.sh.gov.cn",
+      "query": "site:stcsm.sh.gov.cn 人工智能 算力 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-10 19:23:24",
+        "completed_at": "2026-06-10 19:23:28",
+        "duration_seconds": 4.0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-3",
+      "site": "zhengce.beijing.gov.cn",
+      "query": "site:zhengce.beijing.gov.cn 算力 软件 申报通知 扶持",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-10 19:23:28",
+        "completed_at": "2026-06-10 19:23:32",
+        "duration_seconds": 4.0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-4",
+      "site": "cdjx.chengdu.gov.cn",
+      "query": "site:cdjx.chengdu.gov.cn 虚拟现实 软件 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-10 19:23:32",
+        "completed_at": "2026-06-10 19:23:36",
+        "duration_seconds": 4.0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-5",
+      "site": "sww.chengdu.gov.cn",
+      "query": "site:sww.chengdu.gov.cn 数字贸易 虚拟现实 政策 2025 2026",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-10 19:23:36",
+        "completed_at": "2026-06-10 19:23:40",
+        "duration_seconds": 4.0
+      },
+      "results": []
+    },
+    {
+      "query_type": "template",
+      "agent_id": "agent-6",
+      "site": "cdqingyang.gov.cn",
+      "query": "site:cdqingyang.gov.cn 文旅 虚拟现实 补贴",
+      "result_count": 0,
+      "timing": {
+        "started_at": "2026-06-10 19:23:40",
+        "completed_at": "2026-06-10 19:23:44",
+        "duration_seconds": 4.0
+      },
+      "results": []
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "_step": "Step 4a - 过滤保留: 通过域名白名单验证的搜索结果",
+  "timing": {
+    "started_at": "2026-06-06T16:05:55.622360",
+    "completed_at": "2026-06-06T16:06:16.546151",
+    "duration_seconds": 20.924
+  },
+  "raw_count": 144,
+  "dedup_before_count": 144,
+  "kept_count": 118,
+  "results": [
+    {
+      "title": "工业和信息化部办公厅关于印发《工业互联网和人工智能融合赋能行动方案》的通知",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2026/art_fe01c168527a406684144a921c5c948b.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "政策文件 - miit.gov.cn",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/index.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "四问+一图，读懂《工业互联网和人工智能融合赋能行动方案》",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/gzdt/art/2026/art_57bbd1d6ebb9433094295a8cb02f3184.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "国务院关于深入实施\"人工智能+\"行动的意见",
+      "url": "https://www.miit.gov.cn/xwfb/szyw/art/2025/art_f8bd63905b384841a84e643c1b9455c7.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "八部门关于印发《\"人工智能+制造\"专项行动实施意见》的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_01010414608a4226b30687773bb21bdf.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部等八部门关于印发《\"人工智能+制造\"专项行动实施意见》的通知",
+      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2026/art_5ea5b1663f264fcea69df0ab00d1f6f3.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部 中央网络安全和信息化委员会办公室 国家发展和改革委员会 国家标准化管理委员会关于印发国家人工智能产业综合标准化体系 建设指南 ...",
+      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2024/art_0b6ff6228d0a47cc9519dd76c7a02ef2.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 人工智能 云渲染 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "两部门关于印发《云计算综合标准化体系建设指南（2025版）》的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2025/art_60eeb6e673e1423ea27ac6dd81830013.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 软件 云计算 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部 国家标准化管理委员会关于印发《云计算综合标准化体系建设指南（2025版）》的通知",
+      "url": "https://www.miit.gov.cn/jgsj/kjs/wjfb/art/2025/art_3bc0dd69a2e044cf97bc314a1798bbad.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 软件 云计算 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部：2025年工业和信息化发展主要目标任务顺利完成",
+      "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_4ba01aa6d2f54ced8ba3490ea4fb52c4.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 软件 云计算 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部发布信息化和工业化融合2025年工作要点 含五方面17项内容",
+      "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2025/art_3bfc098efe044dd7ad56cc298c8d87c4.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 软件 云计算 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部办公厅关于印发《场景化、图谱化推进重点行业 数字化转型的参考指引（2025版）》的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2025/art_c8db9a81264746dc8ac1052d1b4dbbc2.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 软件 云计算 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "最新政策 - miit.gov.cn",
+      "url": "https://www.miit.gov.cn/xwfb/zxzc/index.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 软件 云计算 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部关于印发《算力互联互通行动计划》的通知",
+      "url": "https://www.miit.gov.cn/jgsj/xgj/wjfb/art/2025/art_df6f1348d1894ef38b7558e5328b6abf.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 算力 基础设施 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部办公厅关于开展普惠算力赋能中小企业发展专项行动的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_58259bfb30924d6bb225b82b66d1008d.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 算力 基础设施 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "八问+一图，读懂《算力互联互通行动计划》",
+      "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2025/art_9b3fcf7bdda441008721e5f542cd4c0d.html",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 算力 基础设施 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "工业和信息化部办公厅关于组织开展国家算力互联互通节点建设工作的通知",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_1e5f954ec70a44499acf63655c34b35e.html1/",
+      "source_domain": "miit.gov.cn",
+      "from_query": "site:miit.gov.cn 算力 基础设施 政策 2025 2026",
+      "from_site": "miit.gov.cn"
+    },
+    {
+      "title": "2026年两会专栏 - 中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/ztzl/lhzt/lhzt2026/",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 人工智能 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "2025年两会专栏 - 中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/ztzl/lhzt/lhzt2025/index.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 人工智能 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "科技政策解读 - 中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/satp/kjzcjd/index.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 人工智能 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "科技政策 - 中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/satp/",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 人工智能 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "安徽打造人工智能产业新高地-中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/dfkj/ah/zxdt/202604/t20260417_196429.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 人工智能 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "科技部部长阴和俊出席2025世界人工智能大会暨人工智能全球治理高级别会议-中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/kjbgz/202507/t20250727_194260.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 人工智能 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "文字实录 - 中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/xwzx/twzb/fbh2025091801/twzbwzsl/202509/t20250918_194727.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 人工智能 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 人工智能 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "【高质量完成\"十四五\"规划系列主题新闻发布会】介绍\"十四五\"时期科技创新发展成就 - 中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/xwzx/twzb/fbh2025091801/index.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 数字内容 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "2025年科技部政府信息公开工作年度报告（网页版）",
+      "url": "https://www.most.gov.cn/xxgk/xinxifenlei/xxgknb/202601/t20260130_195827.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 数字内容 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "科技政策解读 - 中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/satp/kjzcjd/",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 数字内容 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/xxgk/xinxifenlei/fdzdgknr/fgzc/gfxwj/",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 数字内容 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/xwzx/",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 数字内容 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/index.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 数字内容 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "科技部党组书记、部长阴和俊主持召开\"十五五\"国家科技创新发展工作座谈会-中华人民共和国科学技术部",
+      "url": "https://www.most.gov.cn/kjbgz/202509/t20250906_194542.html",
+      "source_domain": "most.gov.cn",
+      "from_query": "site:most.gov.cn 数字内容 科技 政策 2025 2026",
+      "from_site": "most.gov.cn"
+    },
+    {
+      "title": "文化和旅游部关于政协十四届全国委员会第二次会议第04940号（文体宣传类452号）提案答复的函",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/zhgl/jytadf/202412/t20241224_957288.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部关于推动数字文化产业高质量发展的意见",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/cyfz/202012/t20201206_916978.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "《文化和旅游部关于推动数字文化产业高质量发展的意见》解读",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/zcjd/202012/t20201205_915493.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化部关于推动数字文化产业创新发展的指导意见",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/gfxwj/202012/t20201204_906313.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部对十四届全国人大二次会议第1994号建议的答复",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/zhgl/jytadf/202412/t20241224_957300.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部办公厅关于公布2023年文化和旅游数字化创新示范案例的通知",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/kjjy/202310/t20231009_949024.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "数字化创新推动文化和旅游高质量发展",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/zcjd/202310/t20231011_949074.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部办公厅关于印发《公共数字文化工程融合创新发展实施方案》的通知",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/ggfw/202012/t20201205_916616.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "中华人民共和国文化和旅游部2025年文化和旅游发展统计公报",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202606/t20260602_966073.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部办公厅关于开展2024年文化和旅游数字化创新示范案例征集评选工作的通知",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/kjjy/202407/t20240708_953948.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 数字文化 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部发布《\"十四五\"文化产业发展规划》",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/zcjd/202106/t20210607_925031.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 文化科技融合 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "PDF pkulxf - 文化和旅游部政府信息公开",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/kjjy/202106/P020210611318062534653.pdf",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 文化科技融合 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部关于印发《\"十四五\"文化和旅游科技创新规划》的通知",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/kjjy/202106/t20210611_925154.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 文化科技融合 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部办公厅关于开展2025年度国家文化和旅游科技创新研发项目申报推荐工作的通知",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/kjjy/202503/t20250307_958756.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 文化科技融合 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "PDF 文旅科教发〔2021〕1号",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/cyfz/202106/P020210607537541941661.pdf",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 文化科技融合 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "中华人民共和国文化和旅游部 2024年文化和旅游发展统计公报",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202505/t20250530_960335.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 文化科技融合 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "文化和旅游部关于印发《\"十四五\"文化产业发展规划》的通知",
+      "url": "https://zwgk.mct.gov.cn/zfxxgkml/cyfz/202106/t20210607_925033.html",
+      "source_domain": "zwgk.mct.gov.cn",
+      "from_query": "site:zwgk.mct.gov.cn 文化科技融合 政策 2025 2026",
+      "from_site": "zwgk.mct.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局关于印发《北京市人工智能赋能工业互联网高质量发展实施方案（2026—2028年）》的通知_政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202605/t20260512_4648108.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "政策解读_北京市经济和信息化局 - Beijing",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcjd/",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京政策_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/ztzl/ywzt/lqjs/lqjszccs/lqjsbjzc/",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "政策文件_北京市经济和信息化局 - Beijing",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "政策文件_北京市经济和信息化局 - Beijing",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/index_2.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局关于发布2026年第二批人工智能赋能新型工业化高质量数据集需求清单公开征集建设单位的通知_政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202604/t20260430_4625633.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "政策与市场双轮驱动 人工智能激发经济新活力_热点聚焦_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/jxdt/zwyw/202509/t20250903_4189994.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局关于发布2026年第一批人工智能赋能新型工业化高质量数据集需求清单 公开征集建设单位的通知_政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202603/t20260320_4562991.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局关于征集人工智能赋能新型工业化高质量数据集需求的通知_政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202601/t20260107_4407489.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "PDF 2025 年人工智能产业及赋能新型工业化创新任务 揭榜挂帅申报指南",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202511/W020251108747165358877.pdf",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 人工智能 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "四个方面重点发力!助推北京信息软件业实现新跨越_工作动态_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/jxdt/gzdt/202601/t20260123_4458712.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局印发《北京市关于支持信息软件企业加强人工智能应用服务能力行动方案（2025年）》的通知_政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202504/t20250408_4059842.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局关于印发《北京市加快建设信息软件产业创新发展高地行动方案》的通知_政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202405/t20240531_3700486.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "PDF 北京市推动软件和信息服务业高质量发展的若干政策措施",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202405/W020240531397173559348.pdf",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "Beijing - 北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局关于印发《北京市推动软件和信息服务业高质量发展的若干政策措施》的通知_政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202405/t20240531_3700364.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "《北京市关于支持信息软件企业加强人工智能应用服务能力行动方案（2025年）》政策宣贯会成功举办",
+      "url": "https://jxj.beijing.gov.cn/jxdt/gzdt/202504/t20250417_4067989.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "《2023北京软件和信息服务业发展报告》正式发布 - Beijing",
+      "url": "https://jxj.beijing.gov.cn/hyjj/zjtx/202306/t20230616_3136527.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "政策+创新双驱动!北京工业和信息软件业实现\"开门红\"_工作动态_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/jxdt/gzdt/202504/t20250424_4073054.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "一图读懂《北京市推动软件和信息服务业高质量发展的若干政策措施》_政策解读_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcjd/202405/t20240531_3700631.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "数字经济_北京市经济和信息化局 - Beijing",
+      "url": "https://jxj.beijing.gov.cn/hyjj/szjj/index_1.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "数字经济_北京市经济和信息化局 - Beijing",
+      "url": "https://jxj.beijing.gov.cn/hyjj/szjj/",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "国务院关于印发\"十四五\"数字经济发展规划的通知_其他政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/qtzc/202406/t20240625_3727199.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "2025年北京数字经济增加值同比增8.7%_开放动态_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/ztzl/ywzt/lqjs/kfdt/202601/t20260130_4478154.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局关于印发《北京市数字经济全产业链开放发展行动方案》的通知_政策文件_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202406/t20240625_3726653.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "2024年事关北京数字经济建设的三件大事_数字经济_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/hyjj/szjj/202401/t20240130_3548733.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "2024年全市数字经济增加值达2万亿元_工作动态_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/jxdt/gzdt/202501/t20250117_3991817.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市经济和信息化局 北京市大兴区人民政府 关于印发《北京数字经济企业出海创新服务 基地三年行动方案 (2026—2028年）》的通知_政策 ...",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcwj/202512/t20251226_4365548.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "数字人解读《北京数字经济企业出海创新服务基地三年行动方案 (2026-2028年）》_政策解读_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcjd/202601/t20260119_4446429.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "关于《北京市数字经济全产业链开放发展行动方案》的政策解读_政策解读_北京市经济和信息化局",
+      "url": "https://jxj.beijing.gov.cn/zwgk/2024zcjd/202406/t20240625_3726674.html",
+      "source_domain": "jxj.beijing.gov.cn",
+      "from_query": "site:jxj.beijing.gov.cn 数字经济 算力 政策 2025 2026",
+      "from_site": "jxj.beijing.gov.cn"
+    },
+    {
+      "title": "超高清+人工智能+超现场——北京市广电局视听科技三大政策发布!_工作动态_北京市广播电视局",
+      "url": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202603/t20260328_4568648.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市支持超高清视听产业发展项目申报指南（2025年）",
+      "url": "https://gdj.beijing.gov.cn/zwxx/tzgg2/202504/t20250401_4051945.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "北京超高清视听，为什么行？——\"北京方案\"绘超高清产业新蓝图_工作动态_北京市广播电视局",
+      "url": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202504/t20250429_4078080.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "超高清+人工智能+超现场——北京市广电局视听科技三大政策发布!_图片新闻_北京市广播电视局",
+      "url": "https://gdj.beijing.gov.cn/phone/tpxw1/202603/t20260328_4568648.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "行业瞩目!北京超高清视听，为什么行？北京市广电局先行一步形成\"北京经验\"_工作动态_北京市广播电视局",
+      "url": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202504/t20250430_4079504.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "关于《北京市超高清视听先锋行动计划 （2024-2026年）》和《北京市关于支持超高清视听产业高质量发展的若干措施》的解读_政策解读_北京市广播电视局",
+      "url": "https://gdj.beijing.gov.cn/phone/zwxx_47193/zcjd2024/202406/t20240604_3703784.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "真技术、好内容、惠民生：北京市广电局大力发展超高清\"第二现场\"_工作动态_北京市广播电视局",
+      "url": "https://gdj.beijing.gov.cn/phone/zwxx_47193/gzbg1/202509/t20250918_4205114.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "《北京市超高清视听先锋行动计划（2024-2026年）》正式发布",
+      "url": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202404/t20240427_3642043.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "北京市加快推动超高清全产业链优化升级_工作动态_北京市广播电视局",
+      "url": "https://gdj.beijing.gov.cn/zwxx/gzbg1/202409/t20240905_3790639.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "《北京市超高清视听先锋行动计划（2024-2026年）》正式发布_工作动态_北京市广播电视局",
+      "url": "https://gdj.beijing.gov.cn/phone/zwxx_47193/gzbg1/202404/t20240427_3642043.html",
+      "source_domain": "gdj.beijing.gov.cn",
+      "from_query": "site:gdj.beijing.gov.cn 超高清 影视科技 政策 2025 2026",
+      "from_site": "gdj.beijing.gov.cn"
+    },
+    {
+      "title": "政策兑现专区",
+      "url": "https://zhengce.beijing.gov.cn/",
+      "source_domain": "zhengce.beijing.gov.cn",
+      "from_query": "site:zhengce.beijing.gov.cn 人工智能 专项资金 2025 2026",
+      "from_site": "zhengce.beijing.gov.cn"
+    },
+    {
+      "title": "政策评价",
+      "url": "http://zhengce.beijing.gov.cn/evaluate/?database=bj&temp=2025",
+      "source_domain": "zhengce.beijing.gov.cn",
+      "from_query": "site:zhengce.beijing.gov.cn 人工智能 专项资金 2025 2026",
+      "from_site": "zhengce.beijing.gov.cn"
+    },
+    {
+      "title": "XLSX zhengce.beijing.gov.cn",
+      "url": "https://zhengce.beijing.gov.cn/bk-fuchi/pub/upload/2025/04/01/a1537c6b52c49b438016df3f10cd1e29.xlsx",
+      "source_domain": "zhengce.beijing.gov.cn",
+      "from_query": "site:zhengce.beijing.gov.cn 人工智能 专项资金 2025 2026",
+      "from_site": "zhengce.beijing.gov.cn"
+    },
+    {
+      "title": "307 Temporary Redirect",
+      "url": "http://zhengce.beijing.gov.cn/library/192/33/50/438650/87341/index.html",
+      "source_domain": "zhengce.beijing.gov.cn",
+      "from_query": "site:zhengce.beijing.gov.cn 人工智能 专项资金 2025 2026",
+      "from_site": "zhengce.beijing.gov.cn"
+    },
+    {
+      "title": "对市政协十四届三次会议 第0093号提案的答复",
+      "url": "https://sheitc.sh.gov.cn/rddbta/20251110/e6cfe3270ca5483e93cbc55701492e6d.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济和信息化委员会关于印发《上海市关于促进智算云产业创新发展的实施意见 （2025-2027年）》的通知",
+      "url": "https://sheitc.sh.gov.cn/cyfz/20250326/b4cc54c1e15b49f7bb18daff671b28d7.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济信息化委关于组织2026年度上海市\"模塑申城\"工程相关补贴申报工作的通知",
+      "url": "https://sheitc.sh.gov.cn/cyfz/20260507/cd1dcb1e5cb4449cbc36c69befafcc0a.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济信息化委关于印发《上海市推进算力资源统一调度指导意见》的通知",
+      "url": "https://www.sheitc.sh.gov.cn/cyfz/20230419/c7cb99fadd52460299d95afdfadb941b.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "对市十六届人大三次会议 第0352号代表建议的答复",
+      "url": "https://sheitc.sh.gov.cn/rddbta/20251030/18256d07cb5546d9b77dcc41b446e8a7.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济信息化委关于印发《上海市进一步扩大人工智能应用的若干措施》的通知",
+      "url": "https://sheitc.sh.gov.cn/cyfz/20250728/e571042d40384fcf859a347eb99e10df.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "对市政协十四届三次会议 第0095号提案的答复",
+      "url": "https://sheitc.sh.gov.cn/rddbta/20251030/3e4ab72a41124d53bba304e117312bde.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 算力 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "【年度盘点】2025年度上海软件和信息服务业发展十件大事",
+      "url": "https://sheitc.sh.gov.cn/dsxxjyzl/20260205/4f8f16ed1be344a08faf8f6232692eba.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "【年度盘点】2024年度上海软件和信息服务业发展十件大事",
+      "url": "https://sheitc.sh.gov.cn/dsxxjyzl/20250127/7624c190178b4cf79d387435b9b56d5c.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济信息化委关于公布2025年度市软件和信息服务产业基地名单的通知",
+      "url": "https://sheitc.sh.gov.cn/gg/20260106/8e691b46967a4e6cab769d78e917c359.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济信息化委关于公布2025年市软件和信息服务产业基地评估结果的通知",
+      "url": "https://www.sheitc.sh.gov.cn/cyfz/20251222/abc923cb053f49449e39062490c18d00.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "\"2025上海软件和信息技术服务业百强\"、 \"2025上海软件和信息技术服务业高成长百家\" 名单公示",
+      "url": "https://sheitc.sh.gov.cn/gg/20251105/51e630449cbe41009449f56073dc924e.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "【年度盘点】2023年度上海软件和信息服务业发展十件大事",
+      "url": "https://sheitc.sh.gov.cn/zxxx/20240105/58ceb721cbc74fb9b9b800b67a1a3ac0.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济信息化委关于开展上海市软件和信息服务产业基地2024年度评估工作的通知",
+      "url": "https://sheitc.sh.gov.cn/cyfz/20250108/831488cc6e934b0bbb15d6251f7d0320.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "DOC 上海市经济和信息化委员会",
+      "url": "https://www.sheitc.sh.gov.cn/cmsres/cc/cce9f78d881240738692433e98cda732/3ecc044faaeb8c97d66533f622ad321f.doc",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "上海市经济信息化委关于开展2023年市软件和信息服务产业基地申报工作的通知",
+      "url": "https://www.sheitc.sh.gov.cn/xxfw/20231024/5645ecc115f444c181c74e4e3e0fb04d.html",
+      "source_domain": "sheitc.sh.gov.cn",
+      "from_query": "site:sheitc.sh.gov.cn 软件信息服务 政策 2025 2026",
+      "from_site": "sheitc.sh.gov.cn"
+    },
+    {
+      "title": "关于发布2025年上海市\"通用人工智能大模型\"基础研究专项指南（第一批）的通知_项目申报_上海市科学技术委员会",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kyjhxm/xmsb/20250430/0720c23c94b047549a63bad932d802be.html",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "关于2025年上海市\"通用人工智能大模型\"基础研究专项的立项通知_科技计划项目结果公布_上海市科学技术委员会",
+      "url": "https://stcsm.sh.gov.cn/zwgk/tzgs/gsgg/bsgsgg/kjjhxmjggb/20251014/b8b0d51c5d8c4c0a90a7928528bfb790.html",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "关于组织申报国家重点研发计划颠覆性技术创新重点专项2025年度人工智能驱动的科学研究领域项目的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kyjhxm/xmsb/20250606/52d9179fabf245449ec3eeca275363eb.html",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "上海市科学技术委员会关于发布2025年度关键技术研发计划\"新一代信息技术\"项目申报指南的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kyjhxm/xmsb/20250905/44e86cafaaee42d49dffb395b885ff27.html",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "PDF 上海市科学技术委员会 - stcsm.sh.gov.cn",
+      "url": "https://stcsm.sh.gov.cn/cmsres/8e/8e04b07470c24ec7a7c44db00b7cfff7/f0535a99d92603100575533631e8d310.pdf",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "PDF 2025 年上海市\"通用人工智",
+      "url": "https://stcsm.sh.gov.cn/cmsres/60/60c3ded5487a4370a852e9a56d66c630/3df992a8adecc0cc4e10c108d03d9e98.pdf",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "PDF 上海市科学技术委员会 - stcsm.sh.gov.cn",
+      "url": "https://stcsm.sh.gov.cn/cmsres/da/daa6f44cb87c44f49c0f42108a115660/86570dfcac3b606131527aa95d559d3f.pdf",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "上海市科学技术委员会关于发布2025年度基础研究计划\"探索者计划\"（第二批）项目申报指南的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kyjhxm/xmsb/20250828/91edb7e392324561894ac11f2facead3.html",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    },
+    {
+      "title": "上海市科学技术委员会关于发布2025年度关键技术研发计划\"前沿与交叉技术领域\"项目申报指南的通知",
+      "url": "https://stcsm.sh.gov.cn/zwgk/kyjhxm/xmsb/20250905/1dd83c0ccd89408fa703588408c7ea70.html",
+      "source_domain": "stcsm.sh.gov.cn",
+      "from_query": "site:stcsm.sh.gov.cn 人工智能 项目 申报 2025 2026",
+      "from_site": "stcsm.sh.gov.cn"
+    }
+  ]
+}

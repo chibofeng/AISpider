@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "defaultMode": "bypassPermissions",
+    "allow": [
+      "Bash(python *)",
+      "Bash(python3 *)",
+      "WebSearch",
+      "WebFetch",
+      "Write",
+      "Read",
+      "Edit",
+      "Skill(policy-search)",
+      "Bash(curl *)",
+      "Bash(curl --version)",
+      "Bash(wget *)",
+      "Bash(wget --version)",
+      "Bash(mkdir *)",
+      "Bash(mkdir -p *)",
+      "Bash(cp *)",
+      "Bash(mv *)",
+      "Bash(ls *)",
+      "Bash(find *)",
+      "Bash(cat *)",
+      "Bash(rm *)",
+      "Bash(git *)",
+      "Bash(claude *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(grep *)",
+      "Bash(wc *)",
+      "Bash(echo *)",
+      "Bash(mkdir -p .claude/skills/policy-search/policy-output/**)",
+      "Bash(mkdir .claude/skills/policy-search/policy-output/**)",
+      "Write(.claude/skills/policy-search/policy-output/**)",
+      "Edit(.claude/skills/policy-search/policy-output/**)",
+      "Read(.claude/skills/policy-search/policy-output/**)"
+    ]
+  }
+}
